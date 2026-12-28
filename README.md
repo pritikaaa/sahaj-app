@@ -30,11 +30,11 @@ Open http://localhost:3000. Sign up two or three people, then use **your name (t
 ## Checks
 
 ```bash
-npm test            # 29 unit tests: negotiation rules, validation, formatting, privacy
+npm test           
 ```
 
 ```bash
-npm run test:e2e    # 6 database tests through supabase-js + anon key (creates and deletes its own rows)
+npm run test:e2e   
 ```
 
 ```bash
